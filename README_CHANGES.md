@@ -7,6 +7,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- Corrected spelling in documentation, MDF and comments, the CAN4VSCP bus name and mailto links.
 - Updated license to CERN (947a37f)
 - Changed license to MIT (9d53be7)
 - Updated docs (4cb01f8)
